@@ -1,6 +1,6 @@
-# Small tools for debugging software
+# 18 open-source tools for debugging software
 
-Does the local dev server belong to the Git checkout you’re testing? Why is a Compose variable empty? Did a browser tool really press the button? Why does the same 3D scene look different in two viewers? Pick the question that matches yours. The demos open in a browser without installing anything.
+Does the local dev server belong to the Git checkout you’re testing? Why is a Compose variable empty? Did a browser tool really press the button? Why does the same 3D scene look different in two viewers? Pick the question that matches yours. Many demos open in a browser without installing anything; the local CLI previews have their own quickstarts and stated platform limits.
 
 ## Featured: reliable AI agents & 3D assets
 
@@ -38,4 +38,17 @@ These are independent previews with specific scope limits. Each README includes 
 | Compare animated titles in several writing systems on one timeline | [Polytitle Timeline](https://github.com/gamail767yo-a11y/polytitle-timeline) · [Demo](https://gamail767yo-a11y.github.io/polytitle-timeline/) |
 | See how much of a render a saved sensor log actually covers | [RenderReceipt](https://github.com/gamail767yo-a11y/renderreceipt) · [Demo](https://gamail767yo-a11y.github.io/renderreceipt/) |
 
+## Four more local evidence tools
+
+| If you need to… | Try | Recorded example |
+| --- | --- | --- |
+| See how much memory a trusted Linux command actually uses | [Workspace Governor](https://github.com/gamail767yo-a11y/workspace-governor) — sampled RSS/CPU for a direct child; advisory threshold, not enforcement. | [Job profile](https://github.com/gamail767yo-a11y/workspace-governor/blob/main/examples/job-profile-1mib.html) |
+| Check whether selected local artifacts changed after review | [Review Capsule](https://github.com/gamail767yo-a11y/review-capsule) — pinned SHA-256 receipts and same-length change detection; no upload. | [Comparison report](https://github.com/gamail767yo-a11y/review-capsule/blob/main/examples/local-review/comparison/review.html) |
+| Catch UI changes outside an explicitly allowed region | [Design Contract](https://github.com/gamail767yo-a11y/design-contract) — compare local before/after PNGs with a pixel-scope gate. | [Allowed-change report](https://github.com/gamail767yo-a11y/design-contract/blob/main/examples/user-pair-allowed/review.html) |
+| Find omissions in a selected GitHub comment export | [Research Coverage Gate](https://github.com/gamail767yo-a11y/research-coverage-gate) — reconcile selected export counts; live coverage remains unknown. | [Partial-export report](https://github.com/gamail767yo-a11y/research-coverage-gate/blob/main/examples/export-audit/partial-report.html) |
+
+Download the HTML examples and open them locally to see the full reports.
+
 Repository links open the current source. For a versioned download, use the project’s **Releases** page and check its supported platforms.
+
+**Tried a tool?** A small reproducible example, a bug report or feedback about the workflow is welcome. Open an issue on the relevant repository; please redact private data.

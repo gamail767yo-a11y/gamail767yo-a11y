@@ -6,6 +6,8 @@ Does the local dev server belong to the Git checkout you’re testing? Why is a 
 
 **Practical guide:** [Six cheap checks before you trust a creative export](guides/visual-delivery-checklist.md). Learn which evidence to capture and how to reproduce a controlled example before accepting a visual revision.
 
+**Quick local recipes:** [Pick a problem: seven quick local evidence recipes](guides/choose-your-evidence.md). Try one pinned fixture, compare its expected result, and see what remains unverified.
+
 ## Featured: reliable AI agents & 3D assets
 
 Three new open-source local previews focused on reproducible evidence, not claims of success.

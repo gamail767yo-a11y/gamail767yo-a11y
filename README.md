@@ -2,6 +2,8 @@
 
 Does the local dev server belong to the Git checkout you’re testing? Why is a Compose variable empty? Did a browser tool really press the button? Why does the same 3D scene look different in two viewers? Pick the question that matches yours. Many demos open in a browser without installing anything; the local CLI previews have their own quickstarts and stated platform limits.
 
+**For developers:** [Three checks before calling an AI-assisted change successful](guides/developer-evidence-workflows.md). Reproduce listener identity, Compose variable provenance, and paired evaluation coverage with stable releases.
+
 **Practical guide:** [Six cheap checks before you trust a creative export](guides/visual-delivery-checklist.md). Learn which evidence to capture and how to reproduce a controlled example before accepting a visual revision.
 
 ## Featured: reliable AI agents & 3D assets

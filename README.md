@@ -2,6 +2,18 @@
 
 Does the local dev server belong to the Git checkout you’re testing? Why is a Compose variable empty? Did a browser tool really press the button? Why does the same 3D scene look different in two viewers? Pick the question that matches yours. The demos open in a browser without installing anything.
 
+## Featured: reliable AI agents & 3D assets
+
+Three new open-source local previews focused on reproducible evidence, not claims of success.
+
+| The problem | Try the project | See an actual example |
+| --- | --- | --- |
+| One approval stalls an overnight coding-agent queue | **[DAWN Orchestrator](https://github.com/gamail767yo-a11y/dawn-orchestrator)** — plan independent work and park approvals; offline control-plane preview, no live agent execution. | [Local fixture walkthrough](https://github.com/gamail767yo-a11y/dawn-orchestrator/blob/main/media/dawn-walkthrough.mp4) |
+| A hook exits with code 0, but did the signal reach its intended route? | **[Hook Signal Contract](https://github.com/gamail767yo-a11y/hook-signal-contract)** — compare sanitized captured output with a modeled route; actual agent delivery remains unknown. | [Example diagnostic](https://github.com/gamail767yo-a11y/hook-signal-contract/blob/main/examples/selected-output/warning-report.html) |
+| A GLB looks unchanged, yet its authored origin has moved | **[Geometry Acceptance Contract](https://github.com/gamail767yo-a11y/geometry-acceptance-contract)** — compare two supported static GLB revisions against a pinned contract; unsupported evidence is held, never silently accepted. | [Moved-origin failure report](https://github.com/gamail767yo-a11y/geometry-acceptance-contract/blob/main/examples/user-pair-demo/moved-origin-report.html) |
+
+These are independent previews with specific scope limits. Each README includes a reproducible quickstart and the current verification boundaries.
+
 ## Six places to start
 
 **Agents and evaluations**
